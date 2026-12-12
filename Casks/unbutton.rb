@@ -2,9 +2,9 @@
 cask "unbutton" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:   "e6a0e2d5f6087b0db60aba521e3efb528fcadd5a67f38cdd2b2d8eccb4c16641",
-         intel: "c789044999319cd108ef7ea31685418db77ffcf0bd72dc615957a7d0756e126a"
+  version "0.1.2"
+  sha256 arm:   "872450bdb96ee1828d8ba4c59243d123d069d8ba4fcde86da16c79147b52b472",
+         intel: "f2abea344383704fccec6d9a1c4383fcea2ff3a9d78cca3a173769a4c7162612"
 
   url "https://github.com/tamashy/unbutton/releases/download/v#{version}/unbutton-#{version}-macos-#{arch}.zip"
   name "Unbutton"
